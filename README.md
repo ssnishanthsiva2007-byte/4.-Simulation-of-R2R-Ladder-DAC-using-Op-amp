@@ -15,10 +15,16 @@ To Simulate R2R-Ladder DAC using Op-amp
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
 
-  **CIRCUIT DIAGRAM AND WAVEFORM**
+  **CIRCUIT DIAGRAM**
+<img width="397" height="327" alt="image" src="https://github.com/user-attachments/assets/7381996e-4ea4-4b91-a31a-7163c0de046d" />
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/aaad34c1-c9d1-4fde-990f-0eb786f56b96" />
+
+  **Output waveform**
+
+<img width="1582" height="377" alt="image" src="https://github.com/user-attachments/assets/6d21d79e-8b50-42cb-8a5b-161e9e8ffaa4" />
+
 
 **RESULT:**
 Thus a  Simulation of  R2R-Ladder DAC using Op-amp IC 741 was done.
  
+
